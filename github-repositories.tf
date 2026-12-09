@@ -155,9 +155,9 @@ locals {
         pushers = [data.github_team.all_org_members.id]
       }
     }
-    container_platform_terraform_envoy_gateway_crds = {
-      name         = "container-platform-terraform-envoy-gateway-crds"
-      description  = "Envoy Gateway CRDs terraform module for the Container Platform"
+    container_platform_terraform_coraza_validator = {
+      name         = "container-platform-terraform-coraza-validator"
+      description  = "Coraza Validator terraform module for the Container and Cloud Platform"
       use_template = true
       access = {
         admins  = [module.github_team.id, data.github_team.cloud_platform_engineers.id, data.github_team.cloud_platform.id]
